@@ -1,0 +1,6 @@
+{
+  "name": "Identity Shield AI",
+  "description": "AI-assisted identity and travel document screening with OCR extraction, rule validation, image forensics, face verification, and explainable risk scoring.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
